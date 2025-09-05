@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All-in-One Projects</title>
+  <style>
+     body {
+            margin: 0;
+            font-family: 'Arial, sans-serif';
+            background-color: #e0f7fa;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #157d9d;
+            color:white ;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    nav ul li a:hover { color: #ffd700; }
+
+    section {
+      display: none;
+      padding: 40px;
+      min-height: 90vh;
+    }
+    section.active { display: block; }
+
+    /* ===== Portfolio ===== */
+    #portfolio h1 { font-size: 2rem; margin-bottom: 10px; }
+
+    /* ===== Projects ===== */
+    .main-content {
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            background-color: white;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+            width: 300px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+            margin: 0;
+            background: #4CAF50;
+            color: white;
+        }
+
+        .card p {
+            padding: 15px;
+            margin: 0;
+            color: #333;
+        }
+    
+
+    /* ===== To-Do List ===== */
+    #todo input, #todo button {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+    #todo button { background: #2575fc; color: white; cursor: pointer; }
+    #todo button:hover { background: #1a5ed7; }
+    #tasks { margin-top: 20px; }
+    #tasks li {
+      list-style: none;
+      padding: 10px;
+      background: white;
+      margin: 5px 0;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* ===== Product Listing ===== */
+    #products .controls {
+      margin-bottom: 20px;
+    }
+    #products .controls select {
+      padding: 8px;
+      margin: 0 10px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+            background: rgb(62, 183, 216);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        form label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .profile-pic {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    margin: 20px 0;           
+  }
+
+  .profile-pic img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My All-in-One Projects</h1>
+    <nav>
+      <ul>
+        <li><a onclick="showSection('About')">About me</a></li>
+        <li><a onclick="showSection('todo')">To-Do List</a></li>
+        <li><a onclick="showSection('products')">Products</a></li>
+        <li><a onclick="showSection('projects')">Projects</a></li>
+        <li><a onclick="showSection('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Portfolio Section ===== -->
+  <section id="About" class="active">
+    <h1>About me</h1>
+    <div class="profile-pic">
+    <img src="IMG_20230810_115414.jpg" alt="Profile photo" >
+    </div>
+    <div class="about">
+    <p>Hello, I'm <b>[Biprajoyti]</b>,I am a skilled web developer who spends his days crafting sleek, responsive websites for clients around the world. I'm fluent in HTML,CSS and JavaScript. Whether i'm debugging code or optimizing performance,Icapproach every challenge with patience and precision. Outside of work, i stay curious- experimenting with new frameworks and sharing tips with the developer community online.</p>
+    </div>
+  </section>
+  <!-- ===== Projects Section ===== -->
+  <main class="main-content" id="projects">
+    <div class="card">
+        <img src="https://www.amitree.com/wp-content/uploads/2021/08/the-pros-and-cons-of-paper-to-do-lists.jpeg" alt="Project 1">
+        <h3>Project 1</h3>
+        <p> I create a to-do list where users can add and remove tasks dynamically</p>
+    </div>
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1335695357/vector/quiz-time-speech-bubble-in-paper-cut-style-trivia-show-blue-sticker-in-retro-style-80s-90s.jpg?s=612x612&w=0&k=20&c=cJThQ1xDtCugoyN7zL11VDtwjgOjuagsmIrFG9UKWsI=" alt="Project 2">
+        <h3>Project 2</h3>
+        <p>I create an interactive quiz with multiple questions and Fetch data from a public API like joke API and
+display the data dynamically on the webpage</p>
+    </div>
+    <div class="card">
+        <img src="https://cdn2.mageplaza.com/media/general/OnWj0is.png" alt="Project 3">
+        <h3>Project 3</h3>
+        <p>I build a product page where users can filter items by categories or
+price, and sort them based on criteria like rating</p>
+    </div>
+</main>
+
+  <!-- ===== To-Do List Section ===== -->
+  <section id="todo">
+    <h1>To-Do List (with Local Storage)</h1>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="tasks"></ul>
+  </section>
+
+  <!-- ===== Products Section ===== -->
+  <section id="products">
+    <h1>Product Listing</h1>
+    <div class="controls">
+      <label>Filter by Category:</label>
+      <select id="filter" onchange="renderProducts()">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+      </select>
+      <label>Sort by:</label>
+      <select id="sort" onchange="renderProducts()">
+        <option value="none">None</option>
+        <option value="priceLow">Price: Low to High</option>
+        <option value="priceHigh">Price: High to Low</option>
+        <option value="ratingHigh">Rating: High to Low</option>
+      </select>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+  <!-- ===== Contact Section ===== -->
+<section id="contact">
+    <form id="contact-form">
+    <h2>Contact Us</h2>
+    <p>If you have any questions or need assistance, feel free to reach out!</p>
+    
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+  <script>
+    // ===== Section Switching =====
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+
+    // ===== To-Do List =====
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    function renderTasks() {
+      let list = document.getElementById("tasks");
+      list.innerHTML = "";
+      tasks.forEach((task, i) => {
+        let li = document.createElement("li");
+        li.innerHTML = `<span>${task}</span> 
+                        <button onclick="deleteTask(${i})">❌</button>`;
+        list.appendChild(li);
+      });
+      localStorage.setItem("tasks", JSON.stringify(tasks));
+    }
+    function addTask() {
+      let input = document.getElementById("taskInput");
+      if (input.value.trim() !== "") {
+        tasks.push(input.value.trim());
+        input.value = "";
+        renderTasks();
+      }
+    }
+    function deleteTask(i) {
+      tasks.splice(i, 1);
+      renderTasks();
+    }
+    renderTasks();
+
+    // ===== Product Listing =====
+    let products = [
+      {name:"Laptop", price:600, rating:4.5, category:"electronics" },
+      {name:"Smartphone", price:300, rating:4.7, category:"electronics"},
+      {name:"T-Shirt", price:20, rating:4.2, category:"fashion"},
+      {name:"Shoes", price:50, rating:4.8, category:"fashion"},
+      {name:"Headphones", price:100, rating:4.3, category:"electronics" }
+    ];
+
+    function renderProducts() {
+      let filter = document.getElementById("filter").value;
+      let sort = document.getElementById("sort").value;
+      let grid = document.getElementById("productGrid");
+      let filtered = products.filter(p => filter === "all" || p.category === filter);
+
+      if (sort === "priceLow") filtered.sort((a,b)=>a.price-b.price);
+      if (sort === "priceHigh") filtered.sort((a,b)=>b.price-a.price);
+      if (sort === "ratingHigh") filtered.sort((a,b)=>b.rating-a.rating);
+
+      grid.innerHTML = "";
+      filtered.forEach(p => {
+        let div = document.createElement("div");
+        div.className = "product";
+        div.innerHTML = `<h3>${p.name}</h3>
+                         <p>Price: $${p.price}</p>
+                         <p>Rating: ⭐ ${p.rating}</p>`;
+        grid.appendChild(div);
+      });
+    }
+    renderProducts();
+
+    // ===== Contact Form =====
+     document.getElementById('contact-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        alert('Thank you for your message!');
+        document.getElementById('contact-form').reset();
+    });
+  </script>
+
+</body>
+</html>
